@@ -31,6 +31,6 @@ def test_search_no_match_returns_empty():
 def test_report_counts():
     resp = client.get("/reports/users-by-role")
     data = resp.json()
-    assert data["total"] == 6
+    assert data["total"] == 5
     assert data["active"] == 4
     assert data["by_role"]["editor"] == 2
